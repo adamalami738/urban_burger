@@ -1,0 +1,235 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex,nofollow">
+    <meta name="theme-color" content="#101010">
+    <meta name="description" content="Urban Burger, concepto de hamburguesería urbana.">
+
+    <title>Urban Burger | Smash the rules</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header>
+
+        <a class="logo" href="#inicio">
+            URBAN<span>BURGER.</span>
+        </a>
+
+        <button id="toggle"
+                aria-expanded="false"
+                aria-controls="nav"
+                aria-label="Menú">
+            ☰
+        </button>
+
+        <nav id="nav">
+            <a href="#inicio">Inicio</a>
+            <a href="#carta">Carta</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+
+        <button id="cart-open" class="yellow">
+            Pedido (<span id="count">0</span>)
+        </button>
+
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+
+        <section class="hero" id="inicio">
+
+            <div>
+
+                <p class="tag">STREET FOOD / MADRID</p>
+
+                <h1>
+                    SMASH<br>
+                    THE <em>RULES.</em>
+                </h1>
+
+                <p>
+                    Carne a la plancha, queso fundido y mucho
+                    carácter. Sin complicaciones. Solo sabor.
+                </p>
+
+                <a class="yellow" href="#carta">
+                    EXPLORA LA CARTA →
+                </a>
+
+            </div>
+
+            <img
+                src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=1200&auto=format&fit=crop&q=85"
+                alt="Hamburguesa con queso"
+                fetchpriority="high">
+
+        </section>
+
+        <!-- STREET FOOD STRIP -->
+
+        <div class="strip">
+            SMASH BURGERS ✦ STREET FOOD ✦ BIG FLAVOUR ✦ MADRID
+        </div>
+
+        <!-- MENU -->
+
+        <section id="carta" class="section">
+
+            <p class="tag">01 / THE MENU</p>
+
+            <h2>ELIGE TU <em>FAVORITA.</em></h2>
+
+            <p>Tu hambre, tus reglas.</p>
+
+            <div id="filters"
+                 class="filters"
+                 aria-label="Categorías">
+            </div>
+
+            <div id="products" class="products"></div>
+
+            <p class="muted">
+                Carta y precios ficticios de demostración.
+            </p>
+
+        </section>
+
+        <!-- ABOUT -->
+
+        <section id="nosotros" class="story section">
+
+            <img
+                loading="lazy"
+                src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=1000&auto=format&fit=crop&q=80"
+                alt="Hamburguesa artesanal">
+
+            <div>
+
+                <p class="tag">02 / OUR DNA</p>
+
+                <h2>NO SOMOS <em>ORDINARIOS.</em></h2>
+
+                <p>
+                    Urban Burger es un concepto inspirado en
+                    la cultura street food. Hamburguesas
+                    contundentes, ingredientes sencillos y
+                    una identidad sin miedo a romper las reglas.
+                </p>
+
+                <a class="yellow" href="#carta">
+                    QUIERO UNA →
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- CONTACT -->
+
+        <section id="contacto" class="section">
+
+            <p class="tag">03 / FIND US</p>
+
+            <h2>LET'S <em>EAT.</em></h2>
+
+            <div class="contact">
+
+                <article>
+                    <h3>UBICACIÓN</h3>
+                    <p>Madrid, España</p>
+                    <p>Ubicación ficticia</p>
+                </article>
+
+                <article>
+                    <h3>HORARIO</h3>
+                    <p>Martes – Domingo</p>
+                    <p>13:00 – 23:00</p>
+                </article>
+
+                <article>
+                    <h3>CONTACTO</h3>
+                    <p>contacto@example.com</p>
+                    <p>Proyecto de demostración</p>
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <a class="logo" href="#inicio">
+            URBAN<span>BURGER.</span>
+        </a>
+
+        <p>
+            © <span id="year"></span>
+            · Diseñado por Adam.dev
+            · Proyecto ficticio
+        </p>
+
+    </footer>
+
+    <!-- SHOPPING CART -->
+
+    <dialog id="cart" aria-labelledby="cart-title">
+
+        <div class="cart-head">
+
+            <h2 id="cart-title">TU PEDIDO</h2>
+
+            <button id="cart-close" aria-label="Cerrar pedido">
+                ×
+            </button>
+
+        </div>
+
+        <div id="cart-items"></div>
+
+        <div class="cart-bottom">
+
+            <div class="total">
+                Total
+                <strong id="total">0,00 €</strong>
+            </div>
+
+            <button id="checkout" class="yellow">
+                SOLICITAR PEDIDO
+            </button>
+
+            <p class="muted">
+                Demo: no se envían pedidos reales.
+            </p>
+
+            <p id="message" role="status"></p>
+
+        </div>
+
+    </dialog>
+
+    <!-- NOTIFICATION -->
+
+    <div id="toast" role="status"></div>
+
+    <noscript>
+        Activa JavaScript para consultar la carta interactiva.
+    </noscript>
+
+</body>
+</html>
